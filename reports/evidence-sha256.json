@@ -1,0 +1,9 @@
+{
+  "schema": "missindex.evidence-sha256/v1",
+  "files": {
+    "reports/findings.md": "af6a80ea68979625f6dd185dbb3c74e06e1e0e5cf67a26e995cf4ed9faded415",
+    "reports/malformed.json": "0af35deeb7afdbd04be8532e8d5f5b49fdc2cd2dc85c750e2cdea331b5281cf3",
+    "reports/scenarios.json": "6a6d2bc2c19b153e4f246644325f0a18615dac877bd06befdb5a0f8c10f639df",
+    "reports/upstream.json": "3980082953a8a2c498ed7c0e1369f4c15437503439d10feab81710ac4a3ba61b"
+  }
+}

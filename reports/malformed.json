@@ -1,0 +1,1666 @@
+{
+  "schema": "missindex.malformed/v1",
+  "total_cases": 60,
+  "cases": [
+    {
+      "case_id": "duplicate-index:000",
+      "category": "duplicate-index",
+      "layout_id": "hits=0",
+      "hit_positions": [
+        0
+      ],
+      "miss_positions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:001",
+      "category": "duplicate-index",
+      "layout_id": "hits=1",
+      "hit_positions": [
+        1
+      ],
+      "miss_positions": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:002",
+      "category": "duplicate-index",
+      "layout_id": "hits=2",
+      "hit_positions": [
+        2
+      ],
+      "miss_positions": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:003",
+      "category": "duplicate-index",
+      "layout_id": "hits=3",
+      "hit_positions": [
+        3
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:004",
+      "category": "duplicate-index",
+      "layout_id": "hits=4",
+      "hit_positions": [
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:005",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,1",
+      "hit_positions": [
+        0,
+        1
+      ],
+      "miss_positions": [
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:006",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,2",
+      "hit_positions": [
+        0,
+        2
+      ],
+      "miss_positions": [
+        1,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:007",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,3",
+      "hit_positions": [
+        0,
+        3
+      ],
+      "miss_positions": [
+        1,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:008",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,4",
+      "hit_positions": [
+        0,
+        4
+      ],
+      "miss_positions": [
+        1,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:009",
+      "category": "duplicate-index",
+      "layout_id": "hits=1,2",
+      "hit_positions": [
+        1,
+        2
+      ],
+      "miss_positions": [
+        0,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:010",
+      "category": "duplicate-index",
+      "layout_id": "hits=1,3",
+      "hit_positions": [
+        1,
+        3
+      ],
+      "miss_positions": [
+        0,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:011",
+      "category": "duplicate-index",
+      "layout_id": "hits=1,4",
+      "hit_positions": [
+        1,
+        4
+      ],
+      "miss_positions": [
+        0,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:012",
+      "category": "duplicate-index",
+      "layout_id": "hits=2,3",
+      "hit_positions": [
+        2,
+        3
+      ],
+      "miss_positions": [
+        0,
+        1,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:013",
+      "category": "duplicate-index",
+      "layout_id": "hits=2,4",
+      "hit_positions": [
+        2,
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:014",
+      "category": "duplicate-index",
+      "layout_id": "hits=3,4",
+      "hit_positions": [
+        3,
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        0,
+        2
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:015",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,1,2",
+      "hit_positions": [
+        0,
+        1,
+        2
+      ],
+      "miss_positions": [
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0,
+        0
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:016",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,1,3",
+      "hit_positions": [
+        0,
+        1,
+        3
+      ],
+      "miss_positions": [
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0,
+        0
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:017",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,1,4",
+      "hit_positions": [
+        0,
+        1,
+        4
+      ],
+      "miss_positions": [
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0,
+        0
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:018",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,2,3",
+      "hit_positions": [
+        0,
+        2,
+        3
+      ],
+      "miss_positions": [
+        1,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0,
+        0
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "duplicate-index:019",
+      "category": "duplicate-index",
+      "layout_id": "hits=0,2,4",
+      "hit_positions": [
+        0,
+        2,
+        4
+      ],
+      "miss_positions": [
+        1,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0,
+        0
+      ],
+      "rejected": true,
+      "error_category": "duplicate-index",
+      "error_message": "duplicate provider-local indices: [0]",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:000",
+      "category": "missing-row",
+      "layout_id": "hits=0",
+      "hit_positions": [
+        0
+      ],
+      "miss_positions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 4 provider rows, got 3",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:001",
+      "category": "missing-row",
+      "layout_id": "hits=1",
+      "hit_positions": [
+        1
+      ],
+      "miss_positions": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 4 provider rows, got 3",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:002",
+      "category": "missing-row",
+      "layout_id": "hits=2",
+      "hit_positions": [
+        2
+      ],
+      "miss_positions": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 4 provider rows, got 3",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:003",
+      "category": "missing-row",
+      "layout_id": "hits=3",
+      "hit_positions": [
+        3
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 4 provider rows, got 3",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:004",
+      "category": "missing-row",
+      "layout_id": "hits=4",
+      "hit_positions": [
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        0,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 4 provider rows, got 3",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:005",
+      "category": "missing-row",
+      "layout_id": "hits=0,1",
+      "hit_positions": [
+        0,
+        1
+      ],
+      "miss_positions": [
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:006",
+      "category": "missing-row",
+      "layout_id": "hits=0,2",
+      "hit_positions": [
+        0,
+        2
+      ],
+      "miss_positions": [
+        1,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:007",
+      "category": "missing-row",
+      "layout_id": "hits=0,3",
+      "hit_positions": [
+        0,
+        3
+      ],
+      "miss_positions": [
+        1,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:008",
+      "category": "missing-row",
+      "layout_id": "hits=0,4",
+      "hit_positions": [
+        0,
+        4
+      ],
+      "miss_positions": [
+        1,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:009",
+      "category": "missing-row",
+      "layout_id": "hits=1,2",
+      "hit_positions": [
+        1,
+        2
+      ],
+      "miss_positions": [
+        0,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:010",
+      "category": "missing-row",
+      "layout_id": "hits=1,3",
+      "hit_positions": [
+        1,
+        3
+      ],
+      "miss_positions": [
+        0,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:011",
+      "category": "missing-row",
+      "layout_id": "hits=1,4",
+      "hit_positions": [
+        1,
+        4
+      ],
+      "miss_positions": [
+        0,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:012",
+      "category": "missing-row",
+      "layout_id": "hits=2,3",
+      "hit_positions": [
+        2,
+        3
+      ],
+      "miss_positions": [
+        0,
+        1,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:013",
+      "category": "missing-row",
+      "layout_id": "hits=2,4",
+      "hit_positions": [
+        2,
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:014",
+      "category": "missing-row",
+      "layout_id": "hits=3,4",
+      "hit_positions": [
+        3,
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        0,
+        1
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 3 provider rows, got 2",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:015",
+      "category": "missing-row",
+      "layout_id": "hits=0,1,2",
+      "hit_positions": [
+        0,
+        1,
+        2
+      ],
+      "miss_positions": [
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 2 provider rows, got 1",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:016",
+      "category": "missing-row",
+      "layout_id": "hits=0,1,3",
+      "hit_positions": [
+        0,
+        1,
+        3
+      ],
+      "miss_positions": [
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 2 provider rows, got 1",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:017",
+      "category": "missing-row",
+      "layout_id": "hits=0,1,4",
+      "hit_positions": [
+        0,
+        1,
+        4
+      ],
+      "miss_positions": [
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 2 provider rows, got 1",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:018",
+      "category": "missing-row",
+      "layout_id": "hits=0,2,3",
+      "hit_positions": [
+        0,
+        2,
+        3
+      ],
+      "miss_positions": [
+        1,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 2 provider rows, got 1",
+      "partial_output": false
+    },
+    {
+      "case_id": "missing-row:019",
+      "category": "missing-row",
+      "layout_id": "hits=0,2,4",
+      "hit_positions": [
+        0,
+        2,
+        4
+      ],
+      "miss_positions": [
+        1,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        0
+      ],
+      "rejected": true,
+      "error_category": "missing-row",
+      "error_message": "expected 2 provider rows, got 1",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:000",
+      "category": "out-of-range",
+      "layout_id": "hits=0",
+      "hit_positions": [
+        0
+      ],
+      "miss_positions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 4 outside 0..3",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:001",
+      "category": "out-of-range",
+      "layout_id": "hits=1",
+      "hit_positions": [
+        1
+      ],
+      "miss_positions": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        -1,
+        1,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..3",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:002",
+      "category": "out-of-range",
+      "layout_id": "hits=2",
+      "hit_positions": [
+        2
+      ],
+      "miss_positions": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 4 outside 0..3",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:003",
+      "category": "out-of-range",
+      "layout_id": "hits=3",
+      "hit_positions": [
+        3
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        -1,
+        1,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..3",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:004",
+      "category": "out-of-range",
+      "layout_id": "hits=4",
+      "hit_positions": [
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provider_local_indices": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 4 outside 0..3",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:005",
+      "category": "out-of-range",
+      "layout_id": "hits=0,1",
+      "hit_positions": [
+        0,
+        1
+      ],
+      "miss_positions": [
+        2,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        -1,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:006",
+      "category": "out-of-range",
+      "layout_id": "hits=0,2",
+      "hit_positions": [
+        0,
+        2
+      ],
+      "miss_positions": [
+        1,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        3,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 3 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:007",
+      "category": "out-of-range",
+      "layout_id": "hits=0,3",
+      "hit_positions": [
+        0,
+        3
+      ],
+      "miss_positions": [
+        1,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        -1,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:008",
+      "category": "out-of-range",
+      "layout_id": "hits=0,4",
+      "hit_positions": [
+        0,
+        4
+      ],
+      "miss_positions": [
+        1,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        3,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 3 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:009",
+      "category": "out-of-range",
+      "layout_id": "hits=1,2",
+      "hit_positions": [
+        1,
+        2
+      ],
+      "miss_positions": [
+        0,
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        -1,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:010",
+      "category": "out-of-range",
+      "layout_id": "hits=1,3",
+      "hit_positions": [
+        1,
+        3
+      ],
+      "miss_positions": [
+        0,
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        3,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 3 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:011",
+      "category": "out-of-range",
+      "layout_id": "hits=1,4",
+      "hit_positions": [
+        1,
+        4
+      ],
+      "miss_positions": [
+        0,
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        -1,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:012",
+      "category": "out-of-range",
+      "layout_id": "hits=2,3",
+      "hit_positions": [
+        2,
+        3
+      ],
+      "miss_positions": [
+        0,
+        1,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        3,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 3 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:013",
+      "category": "out-of-range",
+      "layout_id": "hits=2,4",
+      "hit_positions": [
+        2,
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        -1,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:014",
+      "category": "out-of-range",
+      "layout_id": "hits=3,4",
+      "hit_positions": [
+        3,
+        4
+      ],
+      "miss_positions": [
+        0,
+        1,
+        2
+      ],
+      "expected_provider_indices": [
+        0,
+        1,
+        2
+      ],
+      "provider_local_indices": [
+        3,
+        1,
+        2
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 3 outside 0..2",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:015",
+      "category": "out-of-range",
+      "layout_id": "hits=0,1,2",
+      "hit_positions": [
+        0,
+        1,
+        2
+      ],
+      "miss_positions": [
+        3,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        -1,
+        1
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..1",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:016",
+      "category": "out-of-range",
+      "layout_id": "hits=0,1,3",
+      "hit_positions": [
+        0,
+        1,
+        3
+      ],
+      "miss_positions": [
+        2,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        2,
+        1
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 2 outside 0..1",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:017",
+      "category": "out-of-range",
+      "layout_id": "hits=0,1,4",
+      "hit_positions": [
+        0,
+        1,
+        4
+      ],
+      "miss_positions": [
+        2,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        -1,
+        1
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..1",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:018",
+      "category": "out-of-range",
+      "layout_id": "hits=0,2,3",
+      "hit_positions": [
+        0,
+        2,
+        3
+      ],
+      "miss_positions": [
+        1,
+        4
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        2,
+        1
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index 2 outside 0..1",
+      "partial_output": false
+    },
+    {
+      "case_id": "out-of-range:019",
+      "category": "out-of-range",
+      "layout_id": "hits=0,2,4",
+      "hit_positions": [
+        0,
+        2,
+        4
+      ],
+      "miss_positions": [
+        1,
+        3
+      ],
+      "expected_provider_indices": [
+        0,
+        1
+      ],
+      "provider_local_indices": [
+        -1,
+        1
+      ],
+      "rejected": true,
+      "error_category": "out-of-range",
+      "error_message": "provider index -1 outside 0..1",
+      "partial_output": false
+    }
+  ]
+}

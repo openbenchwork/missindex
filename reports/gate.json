@@ -1,0 +1,159 @@
+{
+  "schema": "missindex.gate/v1",
+  "criteria_source": "GATE.md (pre-registered, copied verbatim from proposals/batch-18-selected.md section 5 missindex)",
+  "criteria": [
+    {
+      "id": "S1",
+      "description": "Exercise all 30 partial-hit layouts for five documents and all 205 layout/permutation combinations.",
+      "threshold": "partial_hit_layouts == 30 and valid_scenarios == 205 with complete coverage",
+      "observed": {
+        "partial_hit_layouts": 30,
+        "valid_scenarios": 205,
+        "coverage_complete": true,
+        "duplicate_scenarios": 0,
+        "invalid_scenarios": 0,
+        "missing_scenarios": 0
+      },
+      "passed": true
+    },
+    {
+      "id": "S2",
+      "description": "Reproduce the upstream eight-item, two-hit example through the actual pinned LiteLLM helper and identify at least ten failing five-item layouts.",
+      "threshold": "upstream_reproducer == true (pinned litellm==1.86.2 helper) and failing_layouts >= 10",
+      "observed": {
+        "upstream_reproducer": true,
+        "pinned_litellm_ok": true,
+        "litellm_version": "1.86.2",
+        "actual_indices": [
+          0,
+          1,
+          1,
+          2,
+          4,
+          3,
+          4,
+          5
+        ],
+        "documented_upstream_indices": [
+          0,
+          1,
+          1,
+          2,
+          4,
+          3,
+          4,
+          5
+        ],
+        "failing_layouts": 26,
+        "missing_canonical_layouts": 0
+      },
+      "passed": true
+    },
+    {
+      "id": "S3",
+      "description": "Demonstrate at least 20 scenarios where a position-only reindexing repair produces unique indices while retaining incorrect vector ownership.",
+      "threshold": "unique_indices_wrong_vectors >= 20",
+      "observed": {
+        "unique_indices_wrong_vectors": 175
+      },
+      "passed": true
+    },
+    {
+      "id": "S4",
+      "description": "Verify exact original document-vector ownership for all 205 scenarios using the reference merger.",
+      "threshold": "repair.correct_scenarios == 205 and repair.misassigned_vectors == 0",
+      "observed": {
+        "repair": {
+          "correct_scenarios": 205,
+          "misassigned_vectors": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "S5",
+      "description": "Reject all 60 malformed provider responses, comprising 20 duplicate-index, 20 missing-row and 20 out-of-range cases, without producing a partial ingestion result.",
+      "threshold": "malformed.rejected == 60, malformed.partial_outputs == 0, and category counts duplicate-index == 20, missing-row == 20, out-of-range == 20",
+      "observed": {
+        "malformed": {
+          "rejected": 60,
+          "partial_outputs": 0,
+          "total_cases": 60,
+          "duplicate_index": 20,
+          "missing_row": 20,
+          "out_of_range": 20
+        }
+      },
+      "passed": true
+    }
+  ],
+  "kill_criteria": [
+    {
+      "id": "K1",
+      "description": "Kill if the pinned upstream defect is not reproduced.",
+      "observed": {
+        "upstream_reproducer": true,
+        "pinned_litellm_ok": true
+      },
+      "triggered": false
+    },
+    {
+      "id": "K2",
+      "description": "Kill if unique_indices_wrong_vectors < 20.",
+      "observed": {
+        "unique_indices_wrong_vectors": 175
+      },
+      "triggered": false
+    },
+    {
+      "id": "K3",
+      "description": "Kill if any repaired identity mismatch exists (repair.correct_scenarios != 205 or repair.misassigned_vectors != 0).",
+      "observed": {
+        "repair": {
+          "correct_scenarios": 205,
+          "misassigned_vectors": 0
+        }
+      },
+      "triggered": false
+    },
+    {
+      "id": "K4",
+      "description": "Kill if any malformed response produces a partial ingestion output.",
+      "observed": {
+        "malformed": {
+          "partial_outputs": 0
+        }
+      },
+      "triggered": false
+    },
+    {
+      "id": "K5",
+      "description": "Kill if any success threshold fails; merely reproducing LiteLLM #29284 is insufficient.",
+      "observed": {
+        "failed_success_ids": []
+      },
+      "triggered": false
+    }
+  ],
+  "all_success_passed": true,
+  "kill_triggered": false,
+  "gate_passed": true,
+  "partial_hit_layouts": 30,
+  "valid_scenarios": 205,
+  "upstream_reproducer": true,
+  "failing_layouts": 26,
+  "unique_indices_wrong_vectors": 175,
+  "repair": {
+    "correct_scenarios": 205,
+    "misassigned_vectors": 0
+  },
+  "malformed": {
+    "rejected": 60,
+    "partial_outputs": 0,
+    "duplicate_index": 20,
+    "missing_row": 20,
+    "out_of_range": 20,
+    "total_cases": 60
+  },
+  "evidence_issues": []
+}

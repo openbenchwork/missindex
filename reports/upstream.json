@@ -1,0 +1,117 @@
+{
+  "schema": "missindex.upstream/v1",
+  "litellm_version": "1.86.2",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.2.6",
+    "pytest": "8.4.1",
+    "litellm": "1.86.2"
+  },
+  "helper": "LLMCachingHandler._combine_cached_embedding_response_with_api_result",
+  "module_file": "litellm/caching/caching_handler.py",
+  "batch_size": 8,
+  "cache_positions": [
+    1,
+    4
+  ],
+  "provider_local_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "expected_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "documented_upstream_indices": [
+    0,
+    1,
+    1,
+    2,
+    4,
+    3,
+    4,
+    5
+  ],
+  "actual_indices": [
+    0,
+    1,
+    1,
+    2,
+    4,
+    3,
+    4,
+    5
+  ],
+  "actual_vectors": [
+    [
+      200.0
+    ],
+    [
+      101.0
+    ],
+    [
+      201.0
+    ],
+    [
+      202.0
+    ],
+    [
+      104.0
+    ],
+    [
+      203.0
+    ],
+    [
+      204.0
+    ],
+    [
+      205.0
+    ]
+  ],
+  "expected_vectors": [
+    [
+      200.0
+    ],
+    [
+      101.0
+    ],
+    [
+      201.0
+    ],
+    [
+      202.0
+    ],
+    [
+      104.0
+    ],
+    [
+      203.0
+    ],
+    [
+      204.0
+    ],
+    [
+      205.0
+    ]
+  ],
+  "row_types": [
+    "Embedding",
+    "Embedding",
+    "Embedding",
+    "Embedding",
+    "Embedding",
+    "Embedding",
+    "Embedding",
+    "Embedding"
+  ]
+}
